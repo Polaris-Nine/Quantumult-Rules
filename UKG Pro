@@ -1,11 +1,4 @@
 # ===== UKG Pro 专用 =====
 
-# 核心（新架构）
-host-suffix, ukg.net, 美国节点
-
-# 老架构（Kronos）
-host-suffix, mykronos.com, 美国节点
-
-# 可选（保险）
-host-suffix, ukg.com, 美国节点
-host-suffix, kronos.com, 美国节点
+host-suffix, ukg.net
+host-suffix, mykronos.com
